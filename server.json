@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.joelalexolang/mkliniki",
+  "description": "Connect any AI agent to Kenyan health & commerce. Discover real, verified Kenyan doctors for video consults, over-the-counter medicine and fresh groceries for delivery, and route the patient to book and pay on M-Kliniki with escrow-protected payment. Read-only discovery tools; the transaction completes in the authenticated app/WhatsApp.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mkliniki.co.ke/mcp",
+  "repository": { "url": "https://github.com/joelalexolang/mkliniki-mcp", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://api-kjijorqedq-uc.a.run.app/mcp" } ]
+}
