@@ -1,9 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.joelalexolang/mkliniki",
-  "description": "M-Kliniki is Kenya's connected, patient first health platform, built in Kenya: real, licensed doctors by video, pharmacy and grocery delivery, lab tests, and M-Pesa payment kept safe in escrow. This MCP server lets an AI assistant discover real, licensed providers and help a person reach care. Every clinical decision stays with a licensed doctor, and the patient keeps control of their data and money. The tools are for discovery only. Booking and payment complete in the authenticated M-Kliniki app.",
+  "name": "ke.co.mkliniki/mkliniki",
+  "description": "Real licensed Kenyan doctors, pharmacy and groceries. AI discovery only, payment held in escrow.",
   "version": "1.0.0",
   "websiteUrl": "https://mkliniki.co.ke",
-  "repository": { "url": "https://github.com/joelalexolang/mkliniki-mcp", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://api-kjijorqedq-uc.a.run.app/mcp" } ]
+  "repository": {
+    "url": "https://github.com/joelalexolang/mkliniki-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api-kjijorqedq-uc.a.run.app/mcp"
+    }
+  ]
 }

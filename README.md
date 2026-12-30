@@ -9,6 +9,18 @@ This [Model Context Protocol](https://modelcontextprotocol.io) server lets an AI
 - Endpoint (Streamable HTTP): `https://api-kjijorqedq-uc.a.run.app/mcp`
 - Auth: none (public, discovery only)
 
+- MCP Registry name: `ke.co.mkliniki/mkliniki`
+
+## Connect
+```json
+{ "mcpServers": { "mkliniki": { "type": "http", "url": "https://api-kjijorqedq-uc.a.run.app/mcp" } } }
+```
+In Claude: Settings, Connectors, Add custom connector, then paste the endpoint.
+
+Try: *"Find a paediatrician in Kenya for a video consult."*
+
+**Emergencies:** this server cannot dispatch help. In Kenya, call 999 or 112.
+
 ## Tools (discovery only)
 | Tool | Description |
 |------|-------------|
